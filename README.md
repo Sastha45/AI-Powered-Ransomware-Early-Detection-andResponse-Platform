@@ -1,0 +1,1 @@
+# AI-Powered-Ransomware-Early-Detection-andResponse-Platform
